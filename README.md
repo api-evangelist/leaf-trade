@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Leaf Trade is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+Leaf Trade operates a wholesale cannabis marketplace that connects cannabis brands, cultivators, distributors, and licensed dispensaries. Its platform provides tools for ordering, inventory management, fulfillment, and digital payments, enabling participants to conduct B2B transactions across multiple markets. The service also offers integrations with industry systems such as Metrc and BioTrack, as well as advertising solutions for brands.
 
-**Areas:** Company
+**Areas:** Wholesale Marketplace · Cannabis · Cultivators · Distributors · Dispensaries · Payments · Integrations · Advertising
 
 ## Leaf Trade on APIs.io
 
@@ -86,29 +86,32 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://forgeglobal.com/leaf-trade_stock/)
+- [Website](https://leaf.trade)
+- [Blog](https://leaf.trade/blog/)
+- [Terms of service](https://leaf.trade/terms-conditions/)
+- [Privacy policy](https://leaf.trade/privacy/)
 
 ## API Evangelist rating
 
-**Kin Score 0.4** — minimal · rubric 0.30.0 · scored 2026-12-05
+**Kin Score 9.3** — minimal · rubric 0.30.0 · scored 2026-12-19
 
 | Facet | Score |
 |---|---|
-| Discoverability | 26.8 |
+| Discoverability | 51.8 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 0.0 |
-| Access clarity | 0.0 |
+| Developer ergonomics | 2.4 |
+| Access clarity | 27.7 |
 
-**Agent readiness 0.0** — human-only
+**Agent readiness 3.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | — |
+| MCP Server | documented (partial credit) |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
@@ -132,7 +135,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 7.1** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/leaf-trade/](https://apis.io/providers/leaf-trade/).
 
